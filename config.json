@@ -1,0 +1,12 @@
+{
+    "notification": {
+        "sckey": "SCT307912TUnGkkPDLiQ7IgcEdgo2ECD3h",
+        "title": "Boss is coming!",
+        "content": "别摸鱼了！",
+        "url": "https://sc.ftqq.com/SCT307912TUnGkkPDLiQ7IgcEdgo2ECD3h.send"
+    },
+    "app_switch": {
+        "use_vscode": false,
+        "custom_app_path": "D:/Software/IDE/Vscode/Microsoft VS Code/Code.exe"
+    }
+}
